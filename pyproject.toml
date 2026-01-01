@@ -1,0 +1,15 @@
+[project]
+name = "fullstack-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "components>=0.0.1a0",
+    "dotenv>=0.9.9",
+    "fastapi>=0.128.0",
+    "openai>=2.14.0",
+    "pydantic>=2.12.5",
+    "python-dotenv>=1.2.1",
+    "requests>=2.32.5",
+]
